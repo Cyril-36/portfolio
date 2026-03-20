@@ -1,0 +1,252 @@
+.projects-page {
+  min-height: 100vh;
+  padding: 2em 4em;
+  background-color: var(--bg);
+}
+
+.projects-page nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2em;
+}
+
+/* Hero */
+.projects-hero {
+  text-align: center;
+  padding: 4em 0 3em;
+}
+
+.projects-heading {
+  font-family: "clashDisplay";
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  color: var(--fg);
+  line-height: 1;
+}
+
+.projects-subtitle {
+  font-family: "clashDisplay";
+  font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+  color: var(--fg);
+  opacity: 0.6;
+  margin-top: 1em;
+}
+
+/* Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3em;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2em 0 4em;
+}
+
+/* Card */
+.project-card {
+  display: block;
+  text-decoration: none;
+  color: var(--fg);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--fg);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.project-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.project-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover .project-card-img img {
+  transform: scale(1.05);
+}
+
+.project-card-info {
+  padding: 1.5em 2em 2em;
+  background: var(--bg);
+  border: 2px solid var(--fg);
+  border-top: none;
+  border-radius: 0 0 20px 20px;
+}
+
+.project-card-info h2 {
+  font-family: "clashDisplay";
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  margin-bottom: 0.3em;
+}
+
+.project-tags {
+  font-family: "spaceGrotesk";
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  opacity: 0.5;
+  margin-bottom: 0.8em;
+}
+
+.project-desc {
+  font-family: "clashDisplay";
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  line-height: 1.6;
+  opacity: 0.75;
+}
+
+/* Footer */
+.projects-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2em 0 4em;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.projects-footer a {
+  color: var(--fg);
+  text-decoration: none;
+  font-size: 1rem;
+  transition: opacity 0.3s;
+}
+
+.projects-footer a:hover {
+  opacity: 0.6;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .projects-page {
+    padding: 1.5em 1.5em;
+  }
+
+  .projects-grid {
+    gap: 2em;
+    max-width: 100%;
+  }
+
+  .projects-hero {
+    padding: 2em 0 1.5em;
+  }
+
+  .project-card {
+    border-radius: 14px;
+  }
+
+  .project-card-img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .project-card-info {
+    padding: 1.2em 1.5em 1.5em;
+    border-radius: 0 0 14px 14px;
+  }
+
+  .project-card-info h2 {
+    font-size: 1.3rem;
+  }
+
+  .project-tags {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+  }
+
+  .project-desc {
+    font-size: 0.85rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .projects-page {
+    padding: 1em 1em;
+  }
+
+  .projects-hero {
+    padding: 1.5em 0 1em;
+  }
+
+  .projects-heading {
+    font-size: 2.5rem;
+  }
+
+  .projects-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .projects-grid {
+    gap: 1.5em;
+  }
+
+  .project-card {
+    border-radius: 12px;
+  }
+
+  .project-card-img {
+    aspect-ratio: auto;
+    background: var(--fg);
+  }
+
+  .project-card-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .project-card-info {
+    padding: 1em 1.2em 1.3em;
+    border-radius: 0 0 12px 12px;
+    border-width: 1.5px;
+  }
+
+  .project-card-info h2 {
+    font-size: 1.1rem;
+    margin-bottom: 0.2em;
+  }
+
+  .project-tags {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5em;
+  }
+
+  .project-desc {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .project-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .projects-footer {
+    padding: 1.5em 0 3em;
+    flex-direction: column;
+    gap: 1em;
+    text-align: center;
+  }
+
+  .projects-footer a {
+    font-size: 0.9rem;
+  }
+}
